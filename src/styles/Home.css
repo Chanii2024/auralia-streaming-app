@@ -1,0 +1,143 @@
+/* General Layout */
+.home-container {
+    font-family: 'Helvetica Neue', sans-serif;
+    text-align: center;
+    background-color: #121212; /* Dark mode background */
+    color: #F5F5F5; /* White text */
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  /* Hero Section */
+  .hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(to right, #42a8c1, #1A1A1A); /* Spotify-like gradient */
+    border-radius: 10px;
+    margin-bottom: 30px;
+  }
+  
+  .hero h1 {
+    font-size: 2.8rem;
+    font-weight: bold;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+  }
+  
+  /* Upload Section */
+  .upload-section, .songs-section {
+    background-color: rgba(255, 255, 255, 0.08); /* Subtle box background */
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+    text-align: left;
+  }
+  
+  .upload-section h2, .songs-section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #50a2cf; /* Accent color */
+  }
+  
+  /* Input Fields */
+  .upload-section input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #333;
+    border-radius: 5px;
+    background-color: #222;
+    color: #F5F5F5;
+  }
+  
+  .upload-section input:focus {
+    border-color: #a951b4;
+    outline: none;
+  }
+  
+  /* Upload Button */
+  .upload-section button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #9a6cbc;
+    border: none;
+    color: #121212;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .upload-section button:hover {
+    background-color: #25a5d7;
+    transform: scale(1.02);
+  }
+  
+  /* Music List */
+  .songs-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .songs-section li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+  }
+  
+  .songs-section li strong {
+    font-size: 1rem;
+  }
+  
+  audio {
+    width: 270px;
+    margin-left: 7px;
+  }
+  
+  /* Main Layout */
+.content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  /* Left Section */
+  .left-section {
+    width: 55%;
+  }
+  
+  /* Right Section */
+  .right-section {
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Trending & Recently Played Sections */
+  .trending-section, .recently-played-section {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+  }
+  
+  .trending-section h2, .recently-played-section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #f1fdf5;
+  }
+  

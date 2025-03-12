@@ -1,0 +1,28 @@
+.google-login {
+    text-align: center;
+    margin: 20px auto;
+  }
+  
+  .login-btn, .logout-btn {
+    background-color: #4285F4;
+    color: white;
+    font-size: 1rem;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .login-btn:hover {
+    background-color: #357AE8;
+  }
+  
+  .logout-btn {
+    background-color: #DB4437;
+  }
+  
+  .logout-btn:hover {
+    background-color: #C1351D;
+  }
+  
