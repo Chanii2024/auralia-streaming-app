@@ -22,9 +22,10 @@ function Navbar() {
           </li>
         ) : (
           <>
-            <li className="user-info">
-              {user.photoURL ? <img src={user.photoURL} alt="User" className="user-avatar" /> : null}
-              Welcome, {user.displayName || user.email}
+            <li>
+              <Link to="/profile">
+                {user.photoURL ? <img src={user.photoURL} alt="User" className="user-avatar" /> : "Profile"}
+              </Link>
             </li>
             <li>
               <button onClick={logout} className="logout-btn">Logout</button>

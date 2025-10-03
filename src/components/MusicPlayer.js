@@ -1,10 +1,10 @@
 import React, { useState, useRef } from "react";
-import "../styles/MusicPlayer.css";
 
 function MusicPlayer({ song }) {
   const audioRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(false);
 
+  // Toggle play and pause
   const togglePlay = () => {
     if (isPlaying) {
       audioRef.current.pause();
@@ -16,11 +16,12 @@ function MusicPlayer({ song }) {
 
   return (
     <div className="music-player">
-      <strong>{song.name}</strong>
+      <strong>{song.name} - {song.artist}</strong>
       <button onClick={togglePlay}>
         {isPlaying ? "Pause ⏸️" : "Play ▶️"}
       </button>
-      <audio ref={audioRef} src={song.url}></audio>
+      {/* Add key to force reset the audio when a new song is selected */}
+      <audio ref={audioRef} key={song.id} src={song.url} />
     </div>
   );
 }

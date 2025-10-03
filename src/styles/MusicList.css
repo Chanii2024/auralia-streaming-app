@@ -1,0 +1,168 @@
+/* Music List Container */
+.music-list {
+  margin: 20px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: #222; /* Dark background */
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Section Title (Header) */
+.music-list h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #1DB954; /* Accent color */
+}
+
+/* Song Item Styling */
+.song-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Song Name Section (Left) */
+.song-name {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+}
+
+.song-name:hover {
+  color: #1DB954;
+}
+
+/* Delete Button Section (Right) */
+.delete-btn {
+  display: flex;
+  align-items: center;
+}
+
+/* Delete Button Style */
+.delete-btn button {
+  background-color: #db4437; /* Red color */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn button:hover {
+  background-color: #ff4c4c;
+}
+
+/* Highlight the Playing Song */
+.song-item.playing {
+  background-color: #1DB954; /* Highlight color for the playing song */
+  color: white;
+  transform: scale(1.05); /* Slight animation effect */
+}
+
+.song-item.playing:hover {
+  background-color: #17a34a;
+}
+
+/* Recently Played Section */
+.recently-played {
+  margin-top: 20px;
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.recently-played h2 {
+  color: #1DB954;
+  text-align: center;
+}
+
+.recently-played .song-item {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+/* Undo Modal Popup Styling */
+.undo-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.undo-modal-content {
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.undo-modal button {
+  background-color: #1DB954; /* Green color */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.undo-modal button:hover {
+  background-color: #17a34a;
+}
+
+/* Fade In Effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Undo Button Section */
+.undo-section {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.undo-section button {
+  background-color: #4285F4; /* Blue color */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.undo-section button:hover {
+  background-color: #357AE8;
+}

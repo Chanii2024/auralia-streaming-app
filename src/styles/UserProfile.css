@@ -1,0 +1,27 @@
+.user-profile {
+    text-align: center;
+    margin: 50px auto;
+    max-width: 400px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-bottom: 15px;
+  }
+  
+  h2 {
+    color: #1DB954;
+  }
+  
+  p {
+    font-size: 1rem;
+    opacity: 0.8;
+  }
+  

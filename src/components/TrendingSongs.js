@@ -1,21 +1,40 @@
-import React from "react";
-import "../styles/TrendingSongs.css"; // Add CSS if needed
+import React, { useState, useEffect } from "react";
+import { database } from "../firebase";
+import { ref, onValue } from "firebase/database";  // Importing Firebase's ref and onValue for real-time data
 
 function TrendingSongs() {
-  const trending = [
-    { name: "Blinding Lights", artist: "The Weeknd" },
-    { name: "Levitating", artist: "Dua Lipa" },
-    { name: "Industry Baby", artist: "Lil Nas X" },
-  ];
+  const [trendingSongs, setTrendingSongs] = useState([]);
+
+  useEffect(() => {
+    // Fetch songs sorted by play count in real-time
+    const songsRef = ref(database, "music");
+    onValue(songsRef, (snapshot) => {
+      const data = snapshot.val();
+      if (data) {
+        const songsArray = Object.entries(data).map(([id, value]) => ({
+          id,
+          ...value,
+        }));
+        // Sort songs by play count (highest first)
+        songsArray.sort((a, b) => (b.playCount || 0) - (a.playCount || 0));
+        setTrendingSongs(songsArray);  // Update state with sorted songs
+      }
+    });
+  }, []);
 
   return (
-    <ul className="trending-list">
-      {trending.map((song, index) => (
-        <li key={index}>
-          <strong>{song.name}</strong> - {song.artist}
-        </li>
-      ))}
-    </ul>
+    <div className="trending-list">
+      
+      {trendingSongs.length === 0 ? (
+        <p>No trending songs available.</p>
+      ) : (
+        trendingSongs.slice(0, 5).map((song) => (
+          <li key={song.id}>
+            <strong>{song.name}</strong> - {song.artist} ({song.playCount || 0} plays)
+          </li>
+        ))
+      )}
+    </div>
   );
 }
 
